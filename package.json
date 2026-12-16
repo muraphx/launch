@@ -1,0 +1,31 @@
+{
+  "name": "@mzphx/launch",
+  "version": "0.1.0",
+  "description": "Free open-source agent distribution & launch playbook CLI",
+  "type": "module",
+  "bin": {
+    "launch": "./bin/launch.mjs"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "launch",
+    "distribution",
+    "outreach",
+    "x",
+    "plg",
+    "anti-slop",
+    "cli",
+    "mzphx"
+  ],
+  "license": "MIT"
+}
